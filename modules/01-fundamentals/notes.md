@@ -1,6 +1,6 @@
 # Module 01: Fundamentals of Blockchain and Distributed Ledger Technology
 
-> **Course Mapping:** CSE3026 — Module 1  
+> **Track:** Module 1 — Core Foundations  
 > **Code Companion:** [`basic_ledger.py`](./basic_ledger.py)
 
 ---

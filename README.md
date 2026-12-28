@@ -1,8 +1,8 @@
-# Blockchain & Distributed Ledger Technology (`blockchain-dlt-engineering`)
+# Blockchain & Distributed Ledger Technology (`blockchain-dlt`)
 
-A structured, hands-on repository covering **Blockchain & Distributed Ledger Technology (DLT)** — aligned with the **CSE3026** syllabus while expanding into real-world engineering labs, smart contracts, security demos, and reference guides.
+A structured, hands-on repository covering **Blockchain & Distributed Ledger Technology (DLT)** — from core fundamentals and cryptography to smart contracts, consensus, security demos, and real-world industry guides.
 
-> Built incrementally with clean, focused commits. Each module pairs **concise study notes** with **runnable code** and **automated tests**.
+> Built incrementally with clean, focused commits. Each module pairs **concise study notes** with **runnable code** and **automated tests**, designed to be accessible and useful for learners and developers alike.
 
 ---
 
@@ -47,7 +47,7 @@ pytest
 ## Repository Layout (Current)
 
 ```text
-blockchain-dlt-engineering/
+blockchain-dlt/
 ├── modules/
 │   └── 01-fundamentals/
 │       ├── basic_ledger.py     # Core Block & Ledger implementation with tamper detection
