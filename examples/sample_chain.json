@@ -1,0 +1,47 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-12-28T00:00:00+00:00",
+    "transactions": [
+      {
+        "message": "Genesis Block \u2014 Ledger Initialized"
+      }
+    ],
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "48ea93f6be4979acfe2f30dd656eaeab3ebbe3f2ebca4dc6ffccc5d38fc58873"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-12-28T00:05:00+00:00",
+    "transactions": [
+      {
+        "sender": "Alice",
+        "recipient": "Bob",
+        "amount": 25.0,
+        "note": "Lab equipment"
+      },
+      {
+        "sender": "Bob",
+        "recipient": "Charlie",
+        "amount": 10.0,
+        "note": "Book share"
+      }
+    ],
+    "previous_hash": "48ea93f6be4979acfe2f30dd656eaeab3ebbe3f2ebca4dc6ffccc5d38fc58873",
+    "hash": "87b37bfbf74bf02c3febcb2cdb49b7a9118ed2eb46b521d847de4a886a536dca"
+  },
+  {
+    "index": 2,
+    "timestamp": "2026-12-28T00:10:00+00:00",
+    "transactions": [
+      {
+        "sender": "Charlie",
+        "recipient": "Diana",
+        "amount": 7.5,
+        "note": "Coffee split"
+      }
+    ],
+    "previous_hash": "87b37bfbf74bf02c3febcb2cdb49b7a9118ed2eb46b521d847de4a886a536dca",
+    "hash": "c6aad56d417e94edc4260824f1bea35cf658060d5f2f37e10c9221f365e17510"
+  }
+]
