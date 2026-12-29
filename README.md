@@ -12,8 +12,7 @@ A structured, hands-on repository covering **Blockchain & Distributed Ledger Tec
 |---|---|---|
 | `modules/01-fundamentals/` | Blocks, hash pointers, chain validation, tamper detection & DLT concepts | ✅ Complete |
 | `modules/02-cryptography/` | SHA-256, Merkle trees + SPV proofs, ECDSA digital signatures & asymmetric crypto | ⏳ Planned |
-| `modules/03-consensus/` | Byzantine Generals, PoW, PoS, DPoS, PBFT, PoA, forks & finality | ⏳ Planned |
-| `modules/04-platforms-contracts/` | Bitcoin vs. Ethereum, UTXO vs. Account model, EVM, gas & Hyperledger Fabric | ⏳ Planned |
+
 
 
 ### Extra Additions Beyond the Base Structure
