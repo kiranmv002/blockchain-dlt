@@ -11,9 +11,7 @@ A structured, hands-on repository covering **Blockchain & Distributed Ledger Tec
 | Section | Focus | Status |
 |---|---|---|
 | `modules/01-fundamentals/` | Blocks, hash pointers, chain validation, tamper detection & DLT concepts | ✅ Complete |
-| `modules/02-cryptography/` | SHA-256, Merkle trees + SPV proofs, ECDSA digital signatures & asymmetric crypto | ⏳ Planned |
-
-
+| `modules/02-cryptography/` | SHA-256, Merkle trees + SPV proofs, ECDSA digital signatures & asymmetric crypto | ✅ Complete |
 
 ### Extra Additions Beyond the Base Structure
 - **Contracts:** `contracts/README.md` (Remix IDE guide), `SupplyChainTracker.sol`, `SimpleVoting.sol`
@@ -24,13 +22,19 @@ A structured, hands-on repository covering **Blockchain & Distributed Ledger Tec
 
 ---
 
-## Quick Start (Day 1 — Module 01)
+## Quick Start
 
 ```bash
-# 1. Run the basic ledger & tamper-detection demo
+# Module 01 — Basic ledger & tamper detection
 python modules/01-fundamentals/basic_ledger.py
 
-# 2. Run automated tests
+# Module 02 — SHA-256, Merkle trees & SPV proofs
+python modules/02-cryptography/hashing_and_merkle.py
+
+# Module 02 — ECDSA digital signatures & RSA-OAEP encryption
+python modules/02-cryptography/digital_signatures.py
+
+# Run all automated tests
 pytest
 ```
 
@@ -41,16 +45,21 @@ pytest
 ```text
 blockchain-dlt/
 ├── modules/
-│   └── 01-fundamentals/
-│       ├── basic_ledger.py     # Core Block & Ledger implementation with tamper detection
-│       └── notes.md            # DLT fundamentals, architecture & blockchain types
+│   ├── 01-fundamentals/
+│   │   ├── basic_ledger.py         # Core Block & Ledger implementation with tamper detection
+│   │   └── notes.md                # DLT fundamentals, architecture & blockchain types
+│   └── 02-cryptography/
+│       ├── hashing_and_merkle.py   # SHA-256 avalanche demo, Merkle tree & SPV proofs
+│       ├── digital_signatures.py   # ECDSA (secp256k1) signatures & RSA-OAEP encryption
+│       └── notes.md                # Hash properties, PKI & asymmetric crypto notes
 ├── examples/
-│   └── sample_chain.json       # Generated sample ledger output
+│   └── sample_chain.json           # Generated sample ledger output
 ├── tests/
-│   ├── conftest.py             # Shared loader for hyphenated module folders
-│   └── test_ledger.py          # Unit tests for Module 01
+│   ├── conftest.py                 # Shared loader for hyphenated module folders
+│   ├── test_ledger.py              # Unit tests for Module 01
+│   └── test_crypto.py              # Unit tests for Module 02
 ├── .gitignore
-├── LICENSE                     # MIT License
+├── LICENSE                         # MIT License
 ├── requirements.txt
 └── README.md
 ```
